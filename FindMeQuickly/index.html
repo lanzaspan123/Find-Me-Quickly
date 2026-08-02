@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Find Me Quickly Slovenia</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <img src="logo.png" class="logo" alt="Find Me Quickly Logo">
+
+</header>
+
+
+
+<div class="divider"></div>
+
+
+
+<main>
+
+
+    <h1>
+        Find Me Quickly Slovenia 🇸🇮
+    </h1>
+
+
+
+    <p class="subtitle">
+        The fastest way to find places in Slovenia.
+    </p>
+
+
+
+    <p class="learning">
+        Expect some bugs, I'm still learning 🚀
+    </p>
+
+
+
+
+
+    <div class="search-box">
+
+
+        <input 
+        id="searchInput"
+        type="text"
+        placeholder="Search for a Slovenian place..."
+        onkeydown="if(event.key === 'Enter') searchPlace()"
+        >
+
+
+
+        <button onclick="searchPlace()">
+            Search
+        </button>
+
+
+
+    </div>
+
+
+
+
+
+    <h2 id="cityName"></h2>
+
+
+
+
+
+    <div id="map"></div>
+
+
+
+
+
+    <p id="description">
+        Search for a location in Slovenia.
+    </p>
+
+
+
+
+
+    <img id="placeImage">
+
+
+
+
+
+    <div id="placeInfo"></div>
+
+
+
+
+</main>
+
+
+
+
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
